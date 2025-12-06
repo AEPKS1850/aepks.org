@@ -1,2 +1,1 @@
-# aepks.org
-Repository for the AEPKS website
+# aepks-website
